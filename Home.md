@@ -42,11 +42,11 @@ Die App wird mit [Flutter](https://flutter.dev/) entwickelt und läuft auf:
 
 | Thema                    | Beschreibung                                 |
 |--------------------------|----------------------------------------------|
-| [Features](Features.md)              | Liste aller Funktionen & Status         |
-| [Datenmodell](Architektur/Datenmodell.md)       | Beschreibung aller Datenklassen         |
-| [Zugriffsrechte](Architektur/Rollen-und-Zugriffsrechte.md) | Übersicht über Berechtigungssystem      |
-| [Setup-Anleitung](Entwicklung/Setup-Anleitung.md)        | Lokales Einrichten des Projekts         |
-| [Roadmap](Ideen-und-ToDos/Roadmap.md)             | Geplante Entwicklungen & ToDos          |
+| [Features](Features)              | Liste aller Funktionen & Status         |
+| [Datenmodell](Architektur/Datenmodell)       | Beschreibung aller Datenklassen         |
+| [Zugriffsrechte](Architektur/Rollen-und-Zugriffsrechte) | Übersicht über Berechtigungssystem      |
+| [Setup-Anleitung](Entwicklung/Setup-Anleitung)        | Lokales Einrichten des Projekts         |
+| [Roadmap](Ideen-und-ToDos/Roadmap)             | Geplante Entwicklungen & ToDos          |
 
 ---
 
